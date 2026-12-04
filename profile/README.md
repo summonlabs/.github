@@ -1,6 +1,6 @@
 # Summon Software Labs
 
-Summon Software Labs develops open-source accelerated-computing infrastructure, distributed fabric systems, data-center control-plane infrastructure, AI systems architecture, and runtime execution governance.
+Summon Software Labs develops open-source accelerated-computing infrastructure, distributed fabric systems, data-center control-plane infrastructure, AI systems architecture, and atomistic execution governance.
 
 The work focuses on decomposing complex infrastructure into explicit, vendor-neutral runtime boundaries with deterministic ownership, authority, lifecycle, recovery, provenance, and evidence.
 
@@ -24,8 +24,8 @@ The architecture separates these concerns so that every transition can be govern
 
 [Data Center Control Plane](data-center.md) is the open-source facility-control substrate from Summon Software Labs: a canonical 72-runtime architecture for composing accelerated-computing and distributed-fabric infrastructure with authoritative physical facility state, capacity, placement, electrical infrastructure, thermal and cooling control, hardware lifecycle, tenancy, policy, failure recovery, observability, economics, and multi-site operation.
 
-## Runtime Execution Governance
+## Atomistic Governance
 
-[Runtime Execution Governance](execution-governance.md) covers AIGOS Core, the open-source AI Governance Operating System foundation beneath AGIOS, and the AIGOS supervisor daemon aigosd: deterministic, policy-bounded, auditable runtime control over intelligence execution, including authority, jurisdiction, cost attribution, formal assurance, and liability.
+[Atomistic Governance](execution-governance.md) covers AIGOS Core, the open-source AI Governance Operating System foundation beneath AGIOS, and the AIGOS supervisor daemon aigosd: deterministic, policy-bounded, auditable runtime control over intelligence execution, including authority, jurisdiction, cost attribution, formal assurance, and liability.
 
 [AGIOS, the Artificial General Intelligence Operating System](https://summonsoftware.net)
